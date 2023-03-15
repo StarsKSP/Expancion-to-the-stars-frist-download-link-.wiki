@@ -12,5 +12,7 @@ known bugs
 
 3-moons without textures
 
+4-BIN File Failure
+
 more info. in kerbal space program forums
 
